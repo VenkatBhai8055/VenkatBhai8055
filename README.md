@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=220&section=header&text=P.%20Nikhil%20Venkat&fontSize=55&fontColor=ffffff&descAlignY=55&descSize=18"  width="100%" alt="P. Nikhil Venkat" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=220&section=header&text=P.%20Nikhil%20Venkat&fontSize=55&fontColor=ffffff&descAlignY=55&descSize=18" width="100%" alt="P. Nikhil Venkat" />
 </p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Pillai-FY_BBA_Finance-8A2BE2?style=for-the-badge" alt="College" />
   <img src="https://img.shields.io/badge/New_Panvel%2C_Mumbai-India-8A2BE2?style=for-the-badge" alt="Location" />
 </p>
@@ -57,7 +59,6 @@ exploring:
   - Finance, investing and markets
 ```
 
-<p align="center">
+<p align="center"><i>"Finance student, curious about tech."</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer" width="100%" alt="" />
-</p>
