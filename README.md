@@ -57,6 +57,7 @@ exploring:
   - Finance, investing and markets
 ```
 
-<p align="center"><i>"Finance student, curious about tech."</i></p>
+<p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer" width="100%" alt="<i>"Finance student, curious about tech."</i>" />
+</p>
